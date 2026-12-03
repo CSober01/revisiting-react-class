@@ -8,21 +8,18 @@ function ProductHighlight() {
         <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
           <ProductCard
             imgSrc="https://picsum.photos/id/231/200/200"
-            imgAlt="The Lorem Ipsum for photos."
-            name="The Lorem Ipsum for photos."
-            price="$99.99"
+            productName="The Lorem Ipsum for photos."
+            productPrice="$99.99"
           />
           <ProductCard
             imgSrc="https://picsum.photos/id/232/200/200"
-            imgAlt="Wireless Bluetooth Earbuds"
-            name="Wireless Bluetooth Earbuds"
-            price="$79.99"
+            productName="Wireless Bluetooth Earbuds"
+            productPrice="$79.99"
           />
           <ProductCard
             imgSrc="https://picsum.photos/200/200"
-            imgAlt="Product 4"
-            name="Stylish Cool Sunglasses in The World"
-            price="$79.99"
+            productName="Stylish Cool Sunglasses in The World"
+            productPrice="$79.99"
           />
         </div>
       </div>
